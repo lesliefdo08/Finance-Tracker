@@ -63,6 +63,11 @@
   border-bottom-color: var(--primary-color);
 }
 
+.main {
+  flex: 1;
+  padding: var(--spacing-lg);
+}
+
 @media (max-width: 768px) {
   .nav {
     position: static;
@@ -83,5 +88,9 @@
   .navLink {
     padding: var(--spacing-sm) var(--spacing-md);
     font-size: var(--font-size-sm);
+  }
+
+  .main {
+    padding: var(--spacing-md);
   }
 }

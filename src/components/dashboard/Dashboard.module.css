@@ -48,3 +48,78 @@
   outline: none;
   border-color: var(--primary-color);
 }
+
+.recentSection {
+  margin-top: var(--spacing-xl);
+}
+
+.sectionTitle {
+  margin: 0 0 var(--spacing-md) 0;
+  font-size: var(--font-size-xl);
+  font-weight: 700;
+  color: var(--text-color);
+}
+
+.recentList {
+  background: var(--background-primary);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  overflow: hidden;
+}
+
+.recentItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--spacing-md) var(--spacing-lg);
+  border-bottom: 1px solid var(--border-light);
+  transition: var(--transition-base);
+}
+
+.recentItem:last-child {
+  border-bottom: none;
+}
+
+.recentItem:hover {
+  background: var(--background-secondary);
+}
+
+.recentDetails {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+}
+
+.recentCategory {
+  font-size: var(--font-size-base);
+  font-weight: 600;
+  color: var(--text-color);
+}
+
+.recentDate {
+  font-size: var(--font-size-sm);
+  color: var(--text-muted);
+}
+
+.recentAmount {
+  font-size: var(--font-size-lg);
+  font-weight: 700;
+}
+
+.recentIncome {
+  color: var(--success-color);
+}
+
+.recentExpense {
+  color: var(--error-color);
+}
+
+@media (max-width: 768px) {
+  .recentItem {
+    padding: var(--spacing-sm) var(--spacing-md);
+  }
+
+  .recentAmount {
+    font-size: var(--font-size-base);
+  }
+}

@@ -1,0 +1,133 @@
+.transactionItem {
+  background: var(--background-primary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: var(--spacing-md);
+  margin-bottom: var(--spacing-md);
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  transition: var(--transition-base);
+}
+
+.transactionItem:hover {
+  box-shadow: var(--shadow-md);
+  border-color: var(--primary-color);
+}
+
+.iconContainer {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--font-size-xl);
+  flex-shrink: 0;
+}
+
+.incomeIcon {
+  background: rgba(16, 185, 129, 0.1);
+  color: var(--success-color);
+}
+
+.expenseIcon {
+  background: rgba(239, 68, 68, 0.1);
+  color: var(--error-color);
+}
+
+.details {
+  flex: 1;
+  min-width: 0;
+}
+
+.topRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-sm);
+  margin-bottom: var(--spacing-xs);
+}
+
+.category {
+  font-size: var(--font-size-base);
+  font-weight: 600;
+  color: var(--text-color);
+}
+
+.amount {
+  font-size: var(--font-size-lg);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.incomeAmount {
+  color: var(--success-color);
+}
+
+.expenseAmount {
+  color: var(--error-color);
+}
+
+.bottomRow {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  flex-wrap: wrap;
+}
+
+.date {
+  font-size: var(--font-size-sm);
+  color: var(--text-muted);
+}
+
+.note {
+  font-size: var(--font-size-sm);
+  color: var(--text-secondary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.deleteButton {
+  padding: var(--spacing-xs) var(--spacing-sm);
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  border: 1px solid var(--error-color);
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--error-color);
+  cursor: pointer;
+  transition: var(--transition-base);
+  flex-shrink: 0;
+}
+
+.deleteButton:hover {
+  background: var(--error-color);
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .transactionItem {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .iconContainer {
+    width: 40px;
+    height: 40px;
+  }
+
+  .topRow {
+    width: 100%;
+  }
+
+  .amount {
+    font-size: var(--font-size-base);
+  }
+
+  .bottomRow {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
